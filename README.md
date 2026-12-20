@@ -1,3 +1,3 @@
-XXIII. Simonyi Konferencia
+XXIV. Simonyi Konferencia
 
-2026.03.24.
+2027.04.06.
